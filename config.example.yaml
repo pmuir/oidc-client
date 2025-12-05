@@ -1,0 +1,40 @@
+# Example configuration file for OIDC Client
+# Copy this to config.yaml and fill in your values
+
+# Required: OIDC issuer URL
+issuer_url: https://accounts.google.com
+
+# Required: Your OIDC client ID
+client_id: YOUR_CLIENT_ID
+
+# Optional: Client secret (not needed for public clients)
+client_secret: YOUR_CLIENT_SECRET
+
+# Redirect URL - must match what's configured in your OIDC provider
+redirect_url: http://localhost:18888/callback
+
+# Space-separated list of scopes to request
+scopes: "openid profile email"
+
+# Enable PKCE (Proof Key for Code Exchange) - recommended for all clients
+use_pkce: true
+
+# Port for the local callback server
+port: 18888
+
+# Enable verbose debug output
+verbose: true
+
+# Save tokens to file after successful authentication
+save_tokens: false
+
+# File path to save tokens (if save_tokens is true)
+token_file: tokens.json
+
+# Skip TLS certificate verification (insecure - only for testing)
+skip_tls_verify: false
+
+# Optional: Override discovered endpoints
+# custom_auth_url: https://custom.example.com/auth
+# custom_token_url: https://custom.example.com/token
+
